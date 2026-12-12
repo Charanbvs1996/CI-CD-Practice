@@ -1,0 +1,5 @@
+IF DB_ID('EmployeeDB') IS NULL
+BEGIN
+    CREATE DATABASE EmployeeDB;
+END
+GO
