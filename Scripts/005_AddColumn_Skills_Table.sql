@@ -7,3 +7,4 @@ BEGIN
     ADD SkillLevel VARCHAR(50);
 END
 GO
+-- Check Trigger Functionality
